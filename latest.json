@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/ronlenserdigital/hwid-checker-releases/main/1.1.0/HWIDChecker.exe",
-  "sha256": "988fe62d3f5572bce51a5bf76d3c19da73a10d11c6d9af24c22a69e75ecabf79",
-  "size": 71901254,
-  "notes": "## What's new in 1.1.0\n- **Automatic updates**: HWID Checker checks for new versions, downloads them in the background and installs them when you restart.\n- Every update is verified with a SHA-256 checksum before it's installed.\n- Patch notes are shown before you update and once after.\n- Settings \u203a General \u203a Updates: check now and automatic downloads.\n\n## Also included (1.0.0)\n- New two-tone logo and application icon, distinct component icons.\n- Help & support page, reorganised Settings, light/dark/system themes.\n- Comparison table with equal columns, highlighted differences and keyboard navigation.\n- Local accounts with recovery codes, remember sign-in and auto-lock.\n"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/ronlenserdigital/hwid-checker-releases/main/1.2.0/HWIDChecker.exe",
+  "sha256": "f7a7d498ffbcef0881fb75da200cfd7107203f4517687cc3826c375ef7e0a6d8",
+  "size": 71904592,
+  "notes": "## What's new in 1.2.0\n- See if TPM 2.0 and Secure Boot are on or off. Open System in the sidebar and look at the Security section.\n- New Turn on or off button with simple steps, and a button that restarts your PC straight into its firmware settings.\n- If TPM or Secure Boot changes, it's flagged and saved in your Change log.\n\n## Also in 1.1.1\n- Help & support is rewritten in plain, simple language.\n"
 }
